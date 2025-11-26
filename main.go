@@ -25,7 +25,7 @@ func main() {
 									<li class="yellow"></li>
 									<li class="blue"></li>
 								</ul>
-								<li>Edit this text in <code>main.go</code> and save the file</li>
+								<li>Edit this text in <code>main.go</code> and save the file - HOT RELOAD - V2,0</li>
 								<li>Restart the application with <code>go run main.go</code></li>
 								<li>Reload browser to see the changes</li>
 							</ol>
